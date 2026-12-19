@@ -5,6 +5,8 @@ You need a problem you care about.
 
 These are the steps behind [Flapu](https://play.google.com/store/apps/details?id=com.jdevsappstudio.flapu), a to-do list that closes.
 
+![The seven steps, what to type, and when each step is done](playbook.png)
+
 ## Start in 5 minutes
 1. Install [Claude Code](https://claude.com/claude-code). It needs a paid Claude plan.
    Not ready to pay? Do steps 1 and 2 on the free [Claude](https://claude.ai) with the prompts in [PROMPTS.md](PROMPTS.md).
@@ -38,9 +40,12 @@ One-page version to print: [app-playbook.pdf](app-playbook.pdf). Full prompts: [
   [Google wants 12 testers for 14 days](https://support.google.com/googleplay/android-developer/answer/14151465), so look for them early.
 
 ## Stuck?
-Comment under the video: the step number, what you see, and what you wanted. The most common one becomes the next video.
+Comment under the video (or open an issue here): the step number, what you see, and what you wanted. The most common one becomes the next video.
 
 ## Going deeper
 [Android skills from Google](https://github.com/android/skills) and [from PL Coding](https://github.com/PL-Coding-GmbH/Skills).
 
 Skills are instructions that Claude follows, so read them before you use any, including these.
+
+## License
+[MIT](LICENSE). Use it, change it, share it. Your app is yours.
