@@ -2,7 +2,7 @@
 
 Copy them one at a time. With the skills installed you only need the short ones in the README.
 Without the skills, these full ones work in any Claude chat. Steps 1 and 2 work on the free plan.
-Watching the video? [PART-1.md](PART-1.md) has steps 1 to 5 in the same order.
+Watching the video? [PART-1.md](PART-1.md) has steps 1 to 5 in the same order, [PART-2.md](PART-2.md) steps 6 and 7.
 
 ## Step 1: ideas, not code
 ```
@@ -62,6 +62,18 @@ List everything the Play Store needs from me, in order, in plain words. Build th
 and open every screen. Do not send anything to the public without my yes.
 ```
 
+## Step 6b: the signing key
+```
+Set up signing for the release build. Give me the command to make the key, I type the password in my own terminal, never here.
+Turn on shrinking, build it, check that it is signed, and check that no key or password is in git.
+```
+
+## Step 6c: an update
+```
+Release a new version: raise the version code, build it, tell me how to put it on the internal test first.
+Do not send it to production before I say yes to this version.
+```
+
 ## Step 7a: messy list
 ```
 I will dump everything that bothers me. Turn it into a numbered table, one row for each thing I said.
@@ -72,6 +84,11 @@ Tick a row only after it works on the phone.
 ```
 Give me four options for this screen as a page I can open, and show each one on the other screens too.
 Do not build yet.
+```
+
+## Step 7c: say no
+```
+Why do we need this? What happens if we leave it out?
 ```
 
 ## Any time you get options A, B and C

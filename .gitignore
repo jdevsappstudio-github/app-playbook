@@ -1,2 +1,13 @@
 __pycache__/
 .DS_Store
+
+# never publish these: signing key, its passwords, the Play API key, builds
+*.jks
+*.keystore
+keystore.properties
+play-publisher*.json
+*.aab
+*.apk
+local.properties
+.gradle/
+build/
