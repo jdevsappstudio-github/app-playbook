@@ -17,8 +17,8 @@ I pick idea [name]. Draw every screen, including empty, error and first-time scr
 
 ## Step 2b: pretend users
 ```
-Don't be nice. Review every screen as three people: a designer, an everyday user who does not care about productivity,
-and someone who only looks at spacing and colour. Number every problem. Say which ones you are guessing.
+Don't be nice. Start 3 agents: a designer, a spacing checker, and a user who does not care about my app.
+Review every screen. Number every problem. Say which ones you are guessing.
 ```
 
 ## Step 2c: every button

@@ -22,8 +22,8 @@ Type these one at a time:
 Draw every screen
 ```
 ```
-Don't be nice. Review every screen as three people: a designer, someone who only looks at spacing and colour,
-and someone who does not care about productivity. Number every problem.
+Don't be nice. Start 3 agents: a designer, a spacing checker, and a user who does not care about my app.
+Review every screen. Number every problem.
 ```
 ```
 /design-flow-review
