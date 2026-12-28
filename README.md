@@ -20,6 +20,11 @@ These are the steps behind [Flapu](https://play.google.com/store/apps/details?id
 
 Come back any time and type `resume`.
 
+**Watching the video?** [PART-1.md](PART-1.md) has everything you type, in order, with a check for each step.
+
+Real examples from Flapu: [the review](examples/1-review.md), [CLAUDE.md](examples/2-CLAUDE.md),
+[the plan](examples/3-PLAN.md), [the kill test](examples/4-kill-test.md).
+
 ## The seven steps
 | Step | What to type | Skill it uses |
 |---|---|---|

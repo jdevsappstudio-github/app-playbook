@@ -2,6 +2,7 @@
 
 Copy them one at a time. With the skills installed you only need the short ones in the README.
 Without the skills, these full ones work in any Claude chat. Steps 1 and 2 work on the free plan.
+Watching the video? [PART-1.md](PART-1.md) has steps 1 to 5 in the same order.
 
 ## Step 1: ideas, not code
 ```
@@ -16,7 +17,7 @@ I pick idea [name]. Draw every screen, including empty, error and first-time scr
 
 ## Step 2b: pretend users
 ```
-Review these screens as three people: a designer, an everyday user who does not care about productivity,
+Don't be nice. Review every screen as three people: a designer, an everyday user who does not care about productivity,
 and someone who only looks at spacing and colour. Number every problem. Say which ones you are guessing.
 ```
 
@@ -31,6 +32,13 @@ and what happens on Cancel, on failure and offline.
 Write a build plan in small pieces, in order. Then write a CLAUDE.md: what the app is, what to read first, the rules,
 what is done, and a last section called "Next step: resume here". Update it and commit after every piece.
 ```
+
+## Step 3b: before you clear the chat
+```
+Read CLAUDE.md as if you had never seen this project. Does it say what the app is, the rules, what is done and the next step?
+Add what is missing, then tell me if it is safe to clear.
+```
+Then `/clear`, then `resume`.
 
 ## Step 4: build small
 ```
@@ -64,6 +72,12 @@ Tick a row only after it works on the phone.
 ```
 Give me four options for this screen as a page I can open, and show each one on the other screens too.
 Do not build yet.
+```
+
+## Any time you get options A, B and C
+```
+Before I pick: explain each option in one plain sentence, say what a normal user would notice, and tell me what goes wrong
+if I pick the one you recommend.
 ```
 
 ## Any time Claude says "that's normal"
